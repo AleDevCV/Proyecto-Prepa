@@ -1,0 +1,102 @@
+{
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\backend\\index.js": {
+    "mtime": 1781663683.3117833,
+    "ast_hash": "0c2be9898a52a7e1cea76dc223c026d2",
+    "semantic_hash": "0c2be9898a52a7e1cea76dc223c026d2"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\backend\\package.json": {
+    "mtime": 1781662233.6770403,
+    "ast_hash": "8577d8e00cf1a128df18038e2a4ee09a",
+    "semantic_hash": "8577d8e00cf1a128df18038e2a4ee09a"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\app\\layout.tsx": {
+    "mtime": 1781666651.1260257,
+    "ast_hash": "ce43e0987d1e6f4bdfe6f2a08bf001fe",
+    "semantic_hash": "ce43e0987d1e6f4bdfe6f2a08bf001fe"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\app\\page.tsx": {
+    "mtime": 1781666684.5590518,
+    "ast_hash": "76ed49d80969d9f10dc5bdcf53fb2ca1",
+    "semantic_hash": "76ed49d80969d9f10dc5bdcf53fb2ca1"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\eslint.config.mjs": {
+    "mtime": 1781662368.9955077,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\next-env.d.ts": {
+    "mtime": 1781664342.1017654,
+    "ast_hash": "d0f8375ae1199dc7acd3977fc33b78b8",
+    "semantic_hash": "d0f8375ae1199dc7acd3977fc33b78b8"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\next.config.ts": {
+    "mtime": 1781662369.070983,
+    "ast_hash": "9b77af189a21a7a64e4bd7a426f64176",
+    "semantic_hash": "9b77af189a21a7a64e4bd7a426f64176"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\package.json": {
+    "mtime": 1781662384.5336645,
+    "ast_hash": "2af4d34d9d3185e26dae1ddd14ba0d47",
+    "semantic_hash": "2af4d34d9d3185e26dae1ddd14ba0d47"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\postcss.config.mjs": {
+    "mtime": 1781662369.0205336,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\tsconfig.json": {
+    "mtime": 1781662384.5316565,
+    "ast_hash": "02fc19ad21338c2ab820a70136310db4",
+    "semantic_hash": "02fc19ad21338c2ab820a70136310db4"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\.github\\copilot-instructions.md": {
+    "mtime": 1781667508.7094884,
+    "ast_hash": "7c3ce5020f75d109e65817bf9f7ca5a8",
+    "semantic_hash": "7c3ce5020f75d109e65817bf9f7ca5a8"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\docker-compose.yml": {
+    "mtime": 1781666957.4348783,
+    "ast_hash": "28a66045ba2e049d3bfda15abb8a45b0",
+    "semantic_hash": "28a66045ba2e049d3bfda15abb8a45b0"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\AGENTS.md": {
+    "mtime": 1781662860.186638,
+    "ast_hash": "9e09241799026ac05be315a2f0b50055",
+    "semantic_hash": "9e09241799026ac05be315a2f0b50055"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\CLAUDE.md": {
+    "mtime": 1781662860.187147,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\README.md": {
+    "mtime": 1781662368.9905064,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": "f15aaa42d5d299d091b1171097ea56ad"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\public\\file.svg": {
+    "mtime": 1781662369.0205336,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\public\\globe.svg": {
+    "mtime": 1781662369.0370266,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\public\\next.svg": {
+    "mtime": 1781662369.0447016,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\public\\vercel.svg": {
+    "mtime": 1781662369.0447016,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "C:\\Users\\MSI LAPTOP\\Documents\\PREPARACION_PROY_1-2026\\frontend\\public\\window.svg": {
+    "mtime": 1781662369.0447016,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}
